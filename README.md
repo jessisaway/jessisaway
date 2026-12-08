@@ -1,29 +1,26 @@
 <div align="center">
-  <h1> Olá, seja muito bem-vindo! 👋 </h1>
+  <h1>Olá, seja muito bem-vindo! 👋</h1>
+  <h3>Analytics Engineer & Data Analyst | Dados & IA</h3>
 </div>
 
-<div align="left">
-  <h3> Analytics Engineer | Dados & IA </h3>
-</div>
+Atuei como **Analytics Engineer** no programa Lighthouse da **Indicium AI**, desenvolvendo modelos **dbt** no **Databricks**, otimizando pipelines em **SQL** e **PySpark** e atuando na governança e qualidade dos dados.
 
-Atuo como **Analytics Engineer** no programa Lighthouse da **Indicium AI**, em cliente do setor financeiro, subindo dados do **Databricks** para modelos **dbt** e cuidando da governança do projeto.
-Como projeto prático, construí um pipeline **Lakehouse** completo (Bronze/Silver/Gold), com modelagem em dbt, relatório executivo em **Power BI**, um modelo de **Machine Learning** para forecast de demanda e uma aplicação de **IA generativa (RAG)** com Databricks Vector Search e LLM.
-Anteriormente, atuei como estagiária em Análise de Dados e Otimização de Processos na **CBMM**, com background vindo da área de Química e Controle de Qualidade.
-- 🔭 Trabalhando com: **Databricks, dbt, PySpark, SQL, Power BI**
-- 🌱 Aprofundando: **RAG, LLMs, Machine Learning aplicado**
-- 🎓 Cursando Bacharelado em **Engenharia de Software** (Previsão 2027)
+Entre meus projetos práticos, construí uma arquitetura **Lakehouse** completa (Bronze/Silver/Gold) com modelagem em dbt, dashboards executivos em **Power BI**, modelos de **Machine Learning** para forecast de demanda e uma aplicação de **IA generativa (RAG)** com Databricks Vector Search e LLM. Anteriormente, estagiei em Análise de Dados e Otimização de Processos na **CBMM**, com foco em KPIs, SLAs e modelagem Star Schema, trazendo base analítica da área de Química e Controle de Qualidade.
 
+- 🔭 **Foco atual:** Engenharia de Dados, Analytics Engineering e Análise de Dados (**SQL, Python, Databricks, dbt, PySpark, Power BI**)
+- 🌱 **Aprofundando:** Bancos de dados PostgreSQL/Supabase, **LLMs, RAG e Agentes com MCP** (Formação DiverseDEV - Mercado Eletrônico & Ada Tech)
+- 🎓 **Formação:** Bacharelado em **Engenharia de Software** - UniCesumar (Previsão: Jul/2027)
 
-  <div align="center">
+<div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  </div>
+</div>
 
 ---
 
